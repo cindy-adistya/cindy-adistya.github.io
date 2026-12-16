@@ -1,32 +1,308 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cindy Adistyayudha | Adhista Viveka Strategic Legal Advisory</title>
-<meta name="description" content="Cindy Adistyayudha, Managing Partner Adhista Viveka Strategic Legal Advisory. E-book tentang fungsi legal dan kontrak bisnis.">
-<link rel="canonical" href="https://cindy-adistya.github.io/">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Cindy Adistyayudha","jobTitle":"Managing Partner","worksFor":{"@type":"Organization","name":"Adhista Viveka Strategic Legal Advisory","alternateName":"Adhista Viveka"},"url":"https://cindy-adistya.github.io/"}
-</script>
-<style>
-body{max-width:720px;margin:0 auto;padding:40px 24px;font:18px/1.65 Calibri,Carlito,sans-serif;color:#000}
-h1,h2,a{color:#641C2A}
-h2{border-bottom:1px solid #B08D57;padding-bottom:6px;margin-top:36px}
-li{margin:10px 0}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cindy Adistyayudha — Strategic Legal Advisor. Business risk through a legal lens.">
+  <meta name="author" content="Cindy Adistyayudha">
+  <link rel="canonical" href="https://cindy-adistya.github.io/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Cindy Adistyayudha","jobTitle":"Strategic Legal Advisor","url":"https://cindy-adistya.github.io/","sameAs":["https://www.linkedin.com/in/cindy-adistyayudha-6755469a/","https://adhistaviveka.com"],"worksFor":{"@type":"Organization","name":"Adhista Viveka Strategic Legal Advisory","url":"https://adhistaviveka.com"}}
+  </script>
+  <title>Cindy Adistyayudha | Strategic Legal Advisor</title>
+  <style>
+    :root{
+      --ink:#202b2b; --muted:#667271; --paper:#f7f7f3; --white:#fff;
+      --teal:#123d3b; --teal2:#1d5a55; --gold:#b79a62; --line:#dfe4df;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}
+    a{color:var(--teal2);text-underline-offset:4px}
+    .shell{width:min(1100px, calc(100% - 48px));margin:auto}
+    header{background:var(--teal);color:#fff;padding:22px 0}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+    .navright{display:flex;align-items:center;gap:24px}
+    nav{display:flex;gap:20px;flex-wrap:wrap}
+    nav a{color:#e6eeea;text-decoration:none;font-size:13px}
+    .lang{display:flex;border:1px solid #78918c;border-radius:99px;padding:3px}
+    .lang button{border:0;background:transparent;color:#e6eeea;padding:7px 12px;border-radius:99px;cursor:pointer;font-weight:700}
+    .lang button.active{background:#fff;color:var(--teal)}
+    .hero{background:var(--teal);color:white;padding:82px 0 88px}
+    .eyebrow{color:#d3bd8b;text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:700}
+    h1{font:500 clamp(42px,7vw,76px)/1.04 var(--serif);letter-spacing:-.035em;margin:20px 0 18px;max-width:850px}
+    .strap{font-size:clamp(16px,2vw,21px);color:#dce7e2;max-width:720px;margin:0}
+    .hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#c2d3cc;font-size:13px}
+    .hero-meta a{color:#e9d8ad}
+    main{padding:0 0 80px}
+    section{padding:66px 0;border-bottom:1px solid var(--line)}
+    .sectionhead{display:grid;grid-template-columns:220px 1fr;gap:35px;margin-bottom:30px}
+    .kicker{color:var(--gold);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;padding-top:9px}
+    h2{font:500 clamp(29px,4vw,42px)/1.15 var(--serif);margin:0;color:var(--teal)}
+    h3{font:600 19px/1.3 var(--serif);color:var(--teal);margin:0 0 8px}
+    p{margin:0 0 15px}
+    .intro{font-size:18px;max-width:780px}
+    .subtle{color:var(--muted)}
+    .pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+    .pill{border:1px solid #cbd6d0;border-radius:99px;padding:7px 12px;font-size:12px;color:#36514d}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+    .panel{background:var(--white);border:1px solid var(--line);padding:25px 26px}
+    .panel p:last-child{margin-bottom:0}
+    .timeline{display:grid;gap:0}
+    .role{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:23px 0;border-top:1px solid var(--line)}
+    .role:first-child{border-top:0;padding-top:0}
+    .date{font-size:12px;color:var(--muted);letter-spacing:.04em}
+    .org{font-weight:700;color:var(--teal);margin-bottom:6px}
+    .role ul{margin:10px 0 0;padding-left:19px;color:#4d5b59}
+    .books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .book{background:#fff;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;min-height:205px}
+    .bookno{font-size:11px;color:var(--gold);font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .book h3{font-size:20px;margin:10px 0}
+    .book .doi{margin-top:auto;padding-top:17px;font-size:12px}
+    .book .doi a{font-weight:700}
+    .book .edition{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+    .credentials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .credential{border-top:2px solid var(--gold);padding:15px 0}
+    .credential strong{display:block;color:var(--teal)}
+    footer{background:#102f2e;color:#d4e0da;padding:35px 0;font-size:13px}
+    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer a{color:#e4d2a8}
+    [data-lang]{display:none}
+    body.id [data-lang="id"],body.en [data-lang="en"]{display:block}
+    .inline-lang{display:inline}
+
+    .hero-layout{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px}
+    .hero-copy{position:relative;z-index:1}
+    .hero-art{position:relative;max-width:510px;margin-left:auto;width:100%;filter:drop-shadow(0 18px 38px rgba(0,0,0,.12))}
+    .hero-art svg{display:block;width:100%;height:auto;overflow:visible}
+    .art-caption{position:absolute;right:2%;bottom:1%;font-size:9px;letter-spacing:.22em;color:#d9c28f}
+    .art-caption span{color:#9fc0b4;padding:0 5px}
+    .hero{position:relative;overflow:hidden;background:
+      radial-gradient(ellipse at 80% 45%,rgba(73,117,105,.28),transparent 38%),
+      linear-gradient(115deg,#102f2e 0%,#123d3b 58%,#194a44 100%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.15;
+      background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+      background-size:54px 54px;mask-image:linear-gradient(90deg,transparent 20%,black 100%)}
+    .hero .shell{position:relative;z-index:1}
+    section{padding:78px 0}
+    .panel{border-radius:3px;box-shadow:0 12px 30px rgba(24,55,49,.035);transition:transform .25s ease,box-shadow .25s ease}
+    .panel:hover,.book:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(24,55,49,.09)}
+    .book{border-radius:3px;position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+    .book:before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(var(--gold),#d9c28f)}
+    .book h3{max-width:95%}
+    .book h3 a{color:inherit;text-decoration:none}
+    .book h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+    .sectionhead{align-items:start}
+    .kicker{white-space:nowrap}
+
+    @media(max-width:760px){
+      .nav{align-items:flex-start;flex-direction:column}
+      .navright{width:100%;justify-content:space-between;flex-wrap:wrap}
+      nav{gap:12px}
+      .hero{padding:62px 0}
+      .hero-layout{grid-template-columns:1fr;gap:18px}
+      .hero-art{max-width:390px;margin:0 auto -8px}
+      .sectionhead{grid-template-columns:1fr;gap:10px}
+      .grid,.books{grid-template-columns:1fr}
+      .role{grid-template-columns:1fr;gap:7px}
+      .credentials{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:430px){.shell{width:min(100% - 32px,1100px)}.credentials{grid-template-columns:1fr}}
+  </style>
 </head>
-<body>
-<h1>Cindy Adistyayudha</h1>
-<p>Cindy Adistyayudha adalah Managing Partner Adhista Viveka Strategic Legal Advisory. Ia menulis e-book tentang fungsi legal, kontrak, dan keputusan bisnis.</p>
-<h2>E-book</h2>
-<ul>
-<li lang="id"><a href="membeli-keamanan.html">Membeli Keamanan, Mengabaikan Hukum?</a></li>
-<li lang="en"><a href="buying-protection.html">Buying Protection, Ignoring the Law?</a></li>
-<li lang="id"><a href="harga-tanda-tangan.html">Harga dari Sebuah Tanda Tangan</a></li>
-<li lang="en"><a href="price-of-a-signature.html">The Price of a Signature</a></li>
-<li lang="id"><a href="jangan-menulis-kontrak.html">Jangan Menulis Kontrak Sebelum Memahami Bisnisnya</a></li>
-<li lang="en"><a href="dont-draft-the-contract.html">Don't Draft the Contract Before You Understand the Business</a></li>
-</ul>
+<body class="id">
+<header>
+  <div class="shell nav">
+    <div class="brand">Cindy Adistyayudha</div>
+    <div class="navright">
+      <nav aria-label="Main navigation">
+        <a href="#profile" data-lang="id">Profil</a><a href="#profile" data-lang="en">Profile</a>
+        <a href="#expertise" data-lang="id">Fokus</a><a href="#expertise" data-lang="en">Focus</a>
+        <a href="#books" data-lang="id">Publikasi</a><a href="#books" data-lang="en">Publications</a>
+        <a href="#contact" data-lang="id">Kontak</a><a href="#contact" data-lang="en">Contact</a>
+      </nav>
+      <div class="lang" aria-label="Choose language">
+        <button class="active" type="button" data-switch="id">ID</button>
+        <button type="button" data-switch="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="shell hero-layout">
+    <div class="hero-copy">
+      <div class="eyebrow" data-lang="id">Profil Profesional · Pemikiran · Publikasi</div>
+      <div class="eyebrow" data-lang="en">Professional Profile · Ideas · Publications</div>
+      <h1>Cindy<br>Adistyayudha</h1>
+      <p class="strap" data-lang="id">Business Risk Through a Legal Lens<br>Strategic Legal Advisor | Governance, Commercial Strategy &amp; Decision-Making</p>
+      <p class="strap" data-lang="en">Business Risk Through a Legal Lens<br>Strategic Legal Advisor | Governance, Commercial Strategy &amp; Decision-Making</p>
+      <div class="hero-meta">
+        <span>Indonesia</span>
+        <a href="https://www.linkedin.com/in/cindy-adistyayudha-6755469a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://adhistaviveka.com" target="_blank" rel="noopener">Adhista Viveka ↗</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Abstract illustration representing law, business systems, and strategic connections" role="img">
+      <svg viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#d9c28f" stop-opacity=".92"/>
+            <stop offset="1" stop-color="#6b9b8d" stop-opacity=".18"/>
+          </linearGradient>
+          <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f4ead3" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#9fc0b4" stop-opacity=".35"/>
+          </linearGradient>
+          <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.2" fill="#d9c28f" opacity=".5"/>
+          </pattern>
+        </defs>
+        <circle cx="275" cy="215" r="178" fill="url(#dots)" opacity=".7"/>
+        <circle cx="275" cy="215" r="145" fill="none" stroke="#d9c28f" stroke-opacity=".42" stroke-width="1"/>
+        <circle cx="275" cy="215" r="112" fill="none" stroke="#b9d0c6" stroke-opacity=".42" stroke-dasharray="3 8"/>
+        <path d="M87 274 C150 90 330 40 435 162 S408 360 246 367 87 274 87 274Z" fill="none" stroke="#d9c28f" stroke-opacity=".65" stroke-width="1.5"/>
+        <path d="M111 112 L226 174 L365 96 L422 264 L294 345 L157 300Z" fill="none" stroke="#a9c5ba" stroke-opacity=".62" stroke-width="1.2"/>
+        <path d="M226 174 L294 345 M365 96 L294 345 M111 112 L157 300 M422 264 L226 174" stroke="#a9c5ba" stroke-opacity=".35"/>
+        <g transform="translate(178 111)">
+          <rect x="0" y="0" width="190" height="218" rx="18" fill="url(#panel)" fill-opacity=".16" stroke="#d8c18c" stroke-opacity=".82"/>
+          <rect x="17" y="18" width="156" height="182" rx="11" fill="#f4f2e9" fill-opacity=".07" stroke="#e8ddc3" stroke-opacity=".48"/>
+          <path d="M49 62 H141 M49 79 H126 M49 96 H139" stroke="#e8ddc3" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+          <path d="M95 122 L95 164 M72 143 H118" stroke="#d9c28f" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="95" cy="143" r="27" fill="none" stroke="#d9c28f" stroke-width="1.5"/>
+          <path d="M80 174 H110" stroke="#d9c28f" stroke-width="1.5" stroke-linecap="round"/>
+          <text x="95" y="190" text-anchor="middle" font-size="8" letter-spacing="2" fill="#f1e8d5">CLARITY</text>
+        </g>
+        <g fill="#d9c28f" stroke="#123d3b" stroke-width="5">
+          <circle cx="111" cy="112" r="8"/><circle cx="365" cy="96" r="9"/>
+          <circle cx="422" cy="264" r="7"/><circle cx="157" cy="300" r="8"/>
+          <circle cx="294" cy="345" r="6"/>
+        </g>
+        <g transform="translate(54 48)">
+          <rect width="92" height="34" rx="17" fill="#f3ead7" fill-opacity=".12" stroke="#d9c28f" stroke-opacity=".75"/>
+          <text x="46" y="22" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#f3ead7">STRATEGY</text>
+        </g>
+        <g transform="translate(369 345)">
+          <rect width="100" height="34" rx="17" fill="#f3ead7" fill-opacity=".12" stroke="#a9c5ba" stroke-opacity=".75"/>
+          <text x="50" y="22" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#e0ebe5">STRUCTURE</text>
+        </g>
+      </svg>
+      <div class="art-caption">LAW <span>×</span> BUSINESS <span>×</span> VALUE</div>
+    </div>
+  </div>
+</div>
+
+<main class="shell">
+  <section id="profile">
+    <div class="sectionhead">
+      <div class="kicker" data-lang="id">01 / Tentang</div>
+      <div class="kicker" data-lang="en">01 / About</div>
+      <h2 data-lang="id">Hukum sebagai bagian dari arsitektur bisnis.</h2>
+      <h2 data-lang="en">Law as part of business architecture.</h2>
+    </div>
+    <div data-lang="id">
+      <p class="intro">Bisnis berskala besar tidak dibangun hanya oleh produk. Bisnis dibangun oleh sistem—arsitektur yang menghubungkan operasional, tata kelola, kepatuhan, kontrak, keuangan, dan pengendalian strategis.</p>
+      <p>Saya melihat fungsi hukum bukan semata-mata sebagai penjaga kepatuhan atau gerbang persetujuan, melainkan sebagai bagian dari mesin bisnis. Pengalaman saya di bidang korporasi, komersial, kepatuhan, dan lingkungan franchise internasional membentuk pendekatan bahwa pertumbuhan yang berkelanjutan membutuhkan arsitektur hukum yang bekerja selaras dengan strategi operasional dan komersial.</p>
+      <p>Saya berfokus menerjemahkan kompleksitas hukum menjadi sistem bisnis yang praktis—membantu perusahaan bertumbuh dengan kejelasan, efisiensi, dan risiko yang terkelola.</p>
+    </div>
+    <div data-lang="en">
+      <p class="intro">Large-scale businesses are rarely built by products alone. They are built by systems—an architecture connecting operations, governance, compliance, contracts, finance, and strategic control.</p>
+      <p>I see the legal function not merely as a compliance gatekeeper, but as part of the business engine. My experience across corporate, commercial, compliance, and international franchise environments has shaped my view that sustainable growth requires legal architecture aligned with operational and commercial strategy.</p>
+      <p>I focus on translating legal complexity into practical business systems that help organizations scale with clarity, efficiency, and controlled risk.</p>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <div class="sectionhead">
+      <div class="kicker" data-lang="id">02 / Fokus</div><div class="kicker" data-lang="en">02 / Focus</div>
+      <h2 data-lang="id">Persimpangan antara hukum, risiko, dan keputusan bisnis.</h2>
+      <h2 data-lang="en">Where law, risk, and business decisions intersect.</h2>
+    </div>
+    <div class="grid">
+      <div class="panel">
+        <h3 data-lang="id">Strategi Korporasi &amp; Komersial</h3><h3 data-lang="en">Corporate &amp; Commercial Strategy</h3>
+        <p class="subtle" data-lang="id">Struktur transaksi, kemitraan strategis, negosiasi komersial, dan pengaturan hubungan antar-pemangku kepentingan.</p>
+        <p class="subtle" data-lang="en">Transaction structuring, strategic partnerships, commercial negotiations, and stakeholder arrangements.</p>
+      </div>
+      <div class="panel">
+        <h3 data-lang="id">Arsitektur Kontrak &amp; Risiko</h3><h3 data-lang="en">Contract &amp; Risk Architecture</h3>
+        <p class="subtle" data-lang="id">Menerjemahkan alur bisnis menjadi hak, kewajiban, alokasi risiko, mekanisme perlindungan, dan solusi kontraktual.</p>
+        <p class="subtle" data-lang="en">Translating business flows into rights, obligations, risk allocation, protection mechanisms, and contractual solutions.</p>
+      </div>
+      <div class="panel">
+        <h3 data-lang="id">Tata Kelola &amp; Kepatuhan</h3><h3 data-lang="en">Governance &amp; Compliance</h3>
+        <p class="subtle" data-lang="id">Kerangka tata kelola, pengendalian internal, kepatuhan regulasi, dan dukungan bagi pengambilan keputusan manajemen.</p>
+        <p class="subtle" data-lang="en">Governance frameworks, internal controls, regulatory compliance, and management decision support.</p>
+      </div>
+      <div class="panel">
+        <h3 data-lang="id">Transformasi Fungsi Legal</h3><h3 data-lang="en">Legal Function Transformation</h3>
+        <p class="subtle" data-lang="id">Perancangan ulang alur kerja, manajemen dokumen, otomasi proses, dan peningkatan efisiensi fungsi hukum.</p>
+        <p class="subtle" data-lang="en">Workflow redesign, document management, process automation, and improvements in legal-function efficiency.</p>
+      </div>
+    </div>
+    <div class="pillrow">
+      <span class="pill">Corporate &amp; Commercial</span><span class="pill">Business Structuring</span>
+      <span class="pill">Governance</span><span class="pill">Risk Management</span>
+      <span class="pill">Contract Strategy</span><span class="pill">Legal Operations</span>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="sectionhead">
+      <div class="kicker" data-lang="id">05 / Publikasi</div><div class="kicker" data-lang="en">05 / Publications</div>
+      <h2 data-lang="id">Buku &amp; e-book</h2><h2 data-lang="en">Books &amp; e-books</h2>
+    </div>
+    <div data-lang="id">
+      <p class="subtle" style="margin-bottom:22px">Edisi Bahasa Indonesia</p>
+      <div class="books">
+        <article class="book"><div class="bookno">01 · Edisi Indonesia</div><h3><a href="membeli-keamanan.html">Membeli Keamanan, Mengabaikan Hukum?</a></h3><p class="subtle">Kajian tentang fungsi legal dan nilai strategisnya dalam melindungi serta menciptakan nilai ekonomi perusahaan.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23975911" target="_blank" rel="noopener">10.5281/zenodo.23975911 ↗</a></div></article>
+        <article class="book"><div class="bookno">02 · Edisi Indonesia</div><h3><a href="harga-tanda-tangan.html">Harga dari Sebuah Tanda Tangan</a></h3><p class="subtle">Bagaimana kontrak dapat mengunci risiko, menggerus likuiditas, dan mengubah keputusan bisnis menjadi krisis.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23637243" target="_blank" rel="noopener">10.5281/zenodo.23637243 ↗</a></div></article>
+        <article class="book"><div class="bookno">03 · Edisi Indonesia</div><h3><a href="jangan-menulis-kontrak.html">Jangan Menulis Kontrak Sebelum Memahami Bisnisnya</a></h3><p class="subtle">Menerjemahkan alur bisnis menjadi klausul yang melindungi nilai transaksi.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23851005" target="_blank" rel="noopener">10.5281/zenodo.23851005 ↗</a></div></article>
+      </div>
+    </div>
+    <div data-lang="en">
+      <p class="subtle" style="margin-bottom:22px">English Editions</p>
+      <div class="books">
+        <article class="book"><div class="bookno">01 · English Edition</div><h3><a href="buying-protection.html">Buying Protection, Ignoring the Law?</a></h3><p class="subtle">The strategic value of the legal function in protecting and creating corporate economic value.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23976129" target="_blank" rel="noopener">10.5281/zenodo.23976129 ↗</a></div></article>
+        <article class="book"><div class="bookno">02 · English Edition</div><h3><a href="price-of-a-signature.html">The Price of a Signature</a></h3><p class="subtle">How contracts lock in risk, erode liquidity, and turn business decisions into crises.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23967247" target="_blank" rel="noopener">10.5281/zenodo.23967247 ↗</a></div></article>
+        <article class="book"><div class="bookno">03 · English Edition</div><h3><a href="dont-draft-the-contract.html">Don't Draft the Contract Before You Understand the Business</a></h3><p class="subtle">Translating business flow into clauses that protect transaction value.</p><div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23874710" target="_blank" rel="noopener">10.5281/zenodo.23874710 ↗</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sectionhead">
+      <div class="kicker" data-lang="id">06 / Terhubung</div><div class="kicker" data-lang="en">06 / Connect</div>
+      <h2 data-lang="id">Gagasan, kolaborasi, dan percakapan profesional.</h2>
+      <h2 data-lang="en">Ideas, collaboration, and professional conversations.</h2>
+    </div>
+    <p class="intro" data-lang="id">Untuk diskusi profesional, kolaborasi, atau kebutuhan advisory, silakan terhubung melalui LinkedIn atau situs Adhista Viveka.</p>
+    <p class="intro" data-lang="en">For professional discussions, collaborations, or advisory enquiries, please connect through LinkedIn or the Adhista Viveka website.</p>
+    <p style="margin-top:22px"><a href="https://www.linkedin.com/in/cindy-adistyayudha-6755469a/" target="_blank" rel="noopener">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="https://adhistaviveka.com" target="_blank" rel="noopener">Adhista Viveka ↗</a></p>
+  </section>
+</main>
+<footer>
+  <div class="shell foot">
+    <span>© 2026 Cindy Adistyayudha</span>
+    <span>Clarity in Complexity · <a href="https://adhistaviveka.com" target="_blank" rel="noopener">Adhista Viveka</a></span>
+  </div>
+</footer>
+<script>
+  const buttons = document.querySelectorAll('[data-switch]');
+  function setLanguage(lang){
+    document.body.classList.remove('id','en');
+    document.body.classList.add(lang);
+    document.documentElement.lang = lang;
+    buttons.forEach(button => {
+      const active = button.dataset.switch === lang;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.switch)));
+</script>
 </body>
 </html>
